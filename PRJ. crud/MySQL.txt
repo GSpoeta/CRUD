@@ -1,0 +1,35 @@
+CREATE DATABASE IF NOT EXISTS tokyodrift;
+
+USE tokyodrift;
+
+CREATE TABLE carros_tokyo (
+
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    modelo VARCHAR(100) NOT NULL,
+
+    piloto VARCHAR(100) NOT NULL,
+
+    ano INT NOT NULL,
+
+    cor VARCHAR(50) NOT NULL,
+
+    motor VARCHAR(100) NOT NULL,
+
+    cavalos INT NOT NULL
+
+);
+
+
+-- SHOW DATABASES;
+
+-- SHOW TABLES;
+
+-- DESCRIBE carros_tokyo;
+
+-- SELECT * FROM carros_tokyo;
+
+
+
+
+
